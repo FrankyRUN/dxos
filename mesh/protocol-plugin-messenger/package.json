@@ -1,0 +1,43 @@
+{
+  "name": "@dxos/protocol-plugin-messenger",
+  "version": "1.0.8",
+  "description": "Protocol plugin messenger.",
+  "homepage": "https://github.com/dxos/protocol/tree/master/packages/protocol-plugin-messenger#readme",
+  "bugs": {
+    "url": "https://github.com/dxos/protocol/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dxos/protocol.git"
+  },
+  "license": "GPL-3.0",
+  "files": [
+    "dist",
+    "index.js"
+  ],
+  "main": "dist/src/index.js",
+  "types": "dist/src/index.d.ts",
+  "scripts": {
+    "build": "toolchain build",
+    "lint": "toolchain lint"
+  },
+  "dependencies": {
+    "@dxos/broadcast": "~1.0.0-beta.11",
+    "@dxos/codec-protobuf": "*",
+    "@dxos/protocol": "*",
+    "debug": "^4.1.1",
+    "source-map-support": "^0.5.12"
+  },
+  "devDependencies": {
+    "@dxos/toolchain-node-library": "*",
+    "@dxos/protocol-network-generator": "*",
+    "coveralls": "^3.0.7",
+    "cpy-cli": "^2.0.0",
+    "del-cli": "^3.0.0",
+    "jest": "^26.2.2",
+    "wait-for-expect": "^3.0.2"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}

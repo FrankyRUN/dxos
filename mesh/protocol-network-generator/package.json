@@ -1,0 +1,38 @@
+{
+  "name": "@dxos/protocol-network-generator",
+  "version": "1.0.8",
+  "description": "Protocol network generator.",
+  "homepage": "https://github.com/dxos/protocol/tree/master/packages/protocol-network-generator#readme",
+  "bugs": {
+    "url": "https://github.com/dxos/protocol/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dxos/protocol.git"
+  },
+  "license": "GPL-3.0",
+  "files": [
+    "dist",
+    "index.js"
+  ],
+  "main": "dist/src/index.js",
+  "types": "dist/src/index.d.ts",
+  "scripts": {
+    "build": "toolchain build",
+    "lint": "toolchain lint"
+  },
+  "dependencies": {
+    "@dxos/network-generator": "~1.0.0-beta.3",
+    "debug": "^4.1.1",
+    "p-event": "^4.2.0",
+    "pump": "^3.0.0"
+  },
+  "devDependencies": {
+    "@dxos/toolchain-node-library": "*",
+    "@dxos/protocol": "*",
+    "wait-for-expect": "^3.0.2"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
