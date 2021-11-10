@@ -2,82 +2,70 @@
 // Copyright 2020 DXOS.org
 //
 
-import React, { useState, useEffect } from 'react';
+import React, { useState } from 'react';
 
-import { GetProfileResponse } from '@dxos/wallet-core';
-
-import { useContentScript } from '../hooks';
+import { createKeyPair } from '@dxos/crypto';
+import { useClient, useProfile } from '@dxos/react-client';
+import { ProfileDialog } from '@dxos/react-framework';
 
 const App = () => {
-  const [profile, setProfile] = useState<GetProfileResponse | undefined>(undefined);
-  const { error: connectionError, rpcClient: contentScript } = useContentScript();
+  const client = useClient();
+  const profile = useProfile();
   const [error, setError] = useState<Error | undefined>(undefined);
-  const rpcClient = contentScript?.rpc;
-  const [parties, setParties] = useState<number | undefined>(undefined);
+  const [inProgress, setInProgress] = useState(false);
 
-  useEffect(() => {
-    if (rpcClient === undefined) {
-      return;
+  const handleCreateProfile = async () => {
+    setInProgress(true);
+    try {
+      await client.halo.createProfile({ ...createKeyPair(), username: 'test' });
+    } catch (e: any) {
+      console.error(e);
+      setError(e);
+    } finally {
+      setInProgress(false);
     }
+  };
 
-    setImmediate(async () => {
-      try {
-        setProfile(await rpcClient.GetProfile({}));
-      } catch (err) {
-        setError(err);
-        console.error('Cannot get the profile', err);
-      }
-    });
-  }, [rpcClient]);
-
-  useEffect(() => {
-    if (profile === undefined || rpcClient === undefined) {
-      return;
+  const handleReset = async () => {
+    setInProgress(true);
+    try {
+      await client.halo.reset();
+      window.location.reload();
+    } catch (e: any) {
+      console.error(e);
+      setError(e);
+    } finally {
+      setInProgress(false);
     }
-
-    const unsubscribe = rpcClient.SubscribeToParties({}).subscribe(result => {
-      setParties(result.partyKeys?.length);
-    }, console.error);
-
-    return unsubscribe;
-  }, [rpcClient, profile]);
-
-  if (connectionError) {
-    console.error(connectionError);
-    return <p>Connection failed.</p>;
-  }
+  };
 
   if (error) {
-    return <p>Connection failed.</p>;
+    return (
+<>
+      <p>Something went wrong.</p>
+      <details>{String(error)}</details>
+    </>
+    );
   }
 
-  if (!rpcClient) {
+  if (!client.initialized) {
     return <p>Connecting to the DXOS Wallet Extension...</p>;
   }
 
   if (!profile) {
-    return <p>Loading profile...</p>;
+    return (
+      <ProfileDialog
+        open={true}
+        onCreate={handleCreateProfile}
+      />
+    );
   }
-
-  if (!profile.publicKey) {
-    return <p>No profile created.</p>;
-  }
-
-  const handleCreateParty = async () => {
-    try {
-      await rpcClient.CreateParty({});
-    } catch (err) {
-      console.error(err);
-      setError(err);
-    }
-  };
 
   return (
     <div style={{ minWidth: 400 }}>
-      <p>Hello, {profile.username ?? profile.publicKey}</p>
-      <p>{profile.publicKey}</p>
-      <button onClick={handleCreateParty}>Create a party</button>
-      {parties !== undefined && <p>You have {parties} parties.</p>}
+      <p>Hello, {profile.username ?? profile.publicKey.toString()}</p>
+      <p>{profile.publicKey.toString()}</p>
+      <button disabled={inProgress} onClick={handleReset}>Reset</button>
     </div>
   );
 };
