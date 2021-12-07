@@ -14,13 +14,16 @@
   },
   "dependencies": {
     "@dxos/codec-protobuf": "workspace:*",
+    "@dxos/bot-factory-client": "workspace:*",
     "@dxos/crypto": "workspace:*",
     "@dxos/echo-db": "workspace:*",
     "@dxos/proto": "workspace:*",
     "@dxos/rpc": "workspace:*",
     "base-x": "~3.0.9",
     "debug": "^4.3.3",
-    "esbuild": "^0.11.23"
+    "esbuild": "^0.11.23",
+    "@dxos/network-manager": "workspace:*",
+    "@dxos/protocol-plugin-rpc": "workspace:*"
   },
   "devDependencies": {
     "@dxos/async": "workspace:*",
