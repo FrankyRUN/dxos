@@ -20,7 +20,7 @@ export const createMockRegistryWithBots = () => {
   assert(botTypeRecord, 'Bot type not found: bot');
   const records = createMockResourceRecords();
   const botRecord = createMockResourceRecord({
-    _typeCID: botTypeRecord!.cid,
+    _typeCID: botTypeRecord.cid,
     _data: {
       localPath: './stories/bots/start-story-bot'
     }
@@ -29,11 +29,11 @@ export const createMockRegistryWithBots = () => {
     resource: {
       id: DXN.parse(BOT_DXN),
       tags: {
-        latest: botTypeRecord!.cid
+        latest: botTypeRecord.cid
       },
       versions: {}
     },
-    record: botTypeRecord!
+    record: botTypeRecord
   };
   const memoryRegistryClient = new MemoryRegistryClient(
     types,
