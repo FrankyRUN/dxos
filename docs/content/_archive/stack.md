@@ -2,4 +2,4 @@
 
 The diagram below illustrates the DXOS stack.
 
-![Stack](./diagrams/stack.svg);
+![Stack](../../assets/diagrams/_archive/stack.svg);
