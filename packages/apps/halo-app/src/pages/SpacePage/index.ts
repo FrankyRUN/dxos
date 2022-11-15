@@ -3,4 +3,3 @@
 //
 
 export * from './SpacePage';
-export * from './SpaceSettingsPage';
