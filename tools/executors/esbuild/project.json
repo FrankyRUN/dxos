@@ -27,5 +27,8 @@
         "{options.outputFile}"
       ]
     }
-  }
+  },
+  "implicitDependencies": [
+    "log-hook"
+  ]
 }
