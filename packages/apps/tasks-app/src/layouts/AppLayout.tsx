@@ -8,7 +8,7 @@ import { Outlet } from 'react-router-dom';
 import { useIdentity } from '@dxos/react-client';
 import { Menubar2, Separator, ProfileMenu } from '@dxos/react-uikit';
 
-import { Main } from '../components/Main';
+import { Main } from '../components';
 
 export const AppLayout = () => {
   const identity = useIdentity();

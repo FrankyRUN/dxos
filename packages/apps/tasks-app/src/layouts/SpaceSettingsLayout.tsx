@@ -9,7 +9,7 @@ import { PublicKey } from '@dxos/client';
 import { useIdentity, useSpace } from '@dxos/react-client';
 import { Menubar2, ProfileMenu, Separator, SpaceLink } from '@dxos/react-uikit';
 
-import { Main } from '../components/Main';
+import { Main } from '../components';
 
 export const SpaceSettingsLayout = () => {
   const { space: spaceHex } = useParams();
