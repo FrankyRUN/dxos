@@ -3,9 +3,6 @@
   "projectType": "application",
   "targets": {
     "bundle": {
-      "dependsOn": [
-        "prebuild"
-      ],
       "executor": "@nrwl/vite:build",
       "options": {
         "outputPath": "packages/experimental/kai/out/kai"
@@ -32,13 +29,10 @@
         "script": "prebuild"
       },
       "outputs": [
-        "{options.outputPath}"
+        "packages/experimental/kai/src/proto/gen"
       ]
     },
     "serve": {
-      "dependsOn": [
-        "prebuild"
-      ],
       "executor": "@nrwl/vite:dev-server",
       "options": {
         "buildTarget": "kai:bundle"
