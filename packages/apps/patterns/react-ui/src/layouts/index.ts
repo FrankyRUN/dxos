@@ -3,3 +3,4 @@
 //
 
 export * from './PanelPopover';
+export * from './PanelSidebar';
