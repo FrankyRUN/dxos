@@ -42,9 +42,6 @@
       "path": "../../core/protocols"
     },
     {
-      "path": "../../experimental/react-client-testing"
-    },
-    {
       "path": "../../experimental/react-registry-client"
     },
     {
