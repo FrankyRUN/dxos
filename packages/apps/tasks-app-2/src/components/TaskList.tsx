@@ -7,6 +7,7 @@ import React, { useRef, useEffect } from 'react';
 
 import { Button, getSize, Loading } from '@dxos/react-components';
 
+import { setCaretPosition } from '../utils/setCaretPosition';
 import { CheckboxItem } from './CheckboxItem';
 import { Input } from './Input';
 import { List } from './List';
@@ -27,21 +28,6 @@ export type Task = {
   completed: boolean;
 };
 
-const setCaretPosition = (el: any, pos: number) => {
-  if (el.createTextRange) {
-    const range = el.createTextRange();
-    range.move('character', pos);
-    range.select();
-  } else {
-    if (el.selectionStart) {
-      el.focus();
-      el.setSelectionRange(pos, pos);
-    } else {
-      el.focus();
-    }
-  }
-};
-
 export const TaskList = <T extends Task = Task>(props: TaskListProps<T>) => {
   const { tasks, title, onTitleChanged, onTaskCreate, onTaskTitleChanged, onTaskCompleteChanged, onTaskDeleted } =
     props;
@@ -53,7 +39,6 @@ export const TaskList = <T extends Task = Task>(props: TaskListProps<T>) => {
   const tasksRefs = useRef<HTMLInputElement[]>([]);
   useEffect(() => {
     tasksRefs.current = tasksRefs.current.slice(0, props.tasks.length);
-    console.log('sliced', tasksRefs.current.length, props.tasks.length, tasksRefs, props.tasks);
   }, [tasks, tasks.length]);
   return (
     <div role='none' className='my-5 py-2 px-6 bg-white dark:bg-neutral-700/50 rounded shadow'>
@@ -113,7 +98,6 @@ export const TaskList = <T extends Task = Task>(props: TaskListProps<T>) => {
                 };
                 const goDown = () => {
                   const el = tasksRefs.current[i + 1];
-                  console.log(el, i, tasksRefs.current.length);
                   if (el) {
                     el?.focus();
                     setCaretPosition(el, caret ?? 0);
