@@ -23,7 +23,6 @@ export const TaskList = observer((props: TaskListProps) => {
       title={title}
       onTitleChanged={(title) => (list.title = title)}
       onTaskCompleteChanged={(task, completed) => {
-        console.log(task, completed);
         task.completed = completed;
       }}
       onTaskTitleChanged={(task, title) => (task.title = title)}
