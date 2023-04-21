@@ -19,12 +19,6 @@
   ],
   "references": [
     {
-      "path": "../../apps/patterns/react-appkit"
-    },
-    {
-      "path": "../../apps/patterns/react-ui"
-    },
-    {
       "path": "../../common/log"
     },
     {
@@ -40,6 +34,9 @@
       "path": "../../ui/aurora-theme"
     },
     {
+      "path": "../../ui/react-appkit"
+    },
+    {
       "path": "../client"
     },
     {
@@ -50,6 +47,9 @@
     },
     {
       "path": "../react-client"
+    },
+    {
+      "path": "../react-shell"
     }
   ]
 }
