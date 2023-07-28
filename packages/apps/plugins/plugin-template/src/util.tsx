@@ -12,6 +12,7 @@ import { Space, TypedObject } from '@dxos/client/echo';
 
 import { TEMPLATE_PLUGIN } from './types';
 
+// TODO(burdon): Anti-pattern to have util.ts?
 // TODO(burdon): Generic "object" var name?
 export const objectToGraphNode = (parent: GraphNode<Space>, object: TypedObject, index: string): GraphNode => ({
   id: object.id,
