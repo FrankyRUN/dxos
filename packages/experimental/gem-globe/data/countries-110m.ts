@@ -2,6 +2,8 @@
 // Copyright 2024 DXOS.org
 //
 
+import { Topology } from 'topojson-specification';
+
 export default {
   type: 'Topology',
   objects: {
@@ -10578,4 +10580,4 @@ export default {
     scale: [0.0036000360003600037, 0.00169255860333201],
     translate: [-180, -85.60903777459767],
   },
-};
+} satisfies Topology;

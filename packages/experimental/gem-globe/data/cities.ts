@@ -2,6 +2,8 @@
 // Copyright 2024 DXOS.org
 //
 
+import { FeatureCollection } from 'geojson';
+
 export default {
   type: 'FeatureCollection',
   features: [
@@ -1206,4 +1208,4 @@ export default {
       },
     },
   ],
-};
+} satisfies FeatureCollection;
