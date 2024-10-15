@@ -3,8 +3,11 @@
 //
 
 import { AST, S, generateEchoId } from '@dxos/echo-schema';
+import { EmailFormat, FormatAnnotationId, FieldValueType, type ViewType } from '@dxos/schema';
 
-import { EmailFormat, FormatAnnotationId, FieldValueType, type ViewType } from '../types';
+//
+// Schema
+//
 
 export const TestSchema = S.Struct({
   name: S.String.pipe(S.annotations({ [AST.DescriptionAnnotationId]: 'Full name.' })),
@@ -26,7 +29,11 @@ export const TestSchema = S.Struct({
 
 export type TestType = S.Schema.Type<typeof TestSchema>;
 
-export const data: TestType = {
+//
+// Data
+//
+
+export const testData: TestType = {
   name: 'Tester',
   email: 'test@example.com',
   address: {
@@ -63,7 +70,7 @@ const fields = [
   },
 ];
 
-export const view: ViewType = {
+export const testView: ViewType = {
   query: {
     schema: TestSchema,
   },

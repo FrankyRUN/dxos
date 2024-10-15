@@ -9,10 +9,6 @@
   "exports": {
     ".": {
       "browser": "./dist/lib/browser/index.mjs",
-      "node": {
-        "require": "./dist/lib/node/index.cjs",
-        "default": "./dist/lib/node-esm/index.mjs"
-      },
       "types": "./dist/types/src/index.d.ts"
     }
   },
@@ -42,6 +38,7 @@
     "@dxos/react-ui-searchlist": "workspace:*",
     "@dxos/react-ui-theme": "workspace:*",
     "@dxos/react-ui-types": "workspace:*",
+    "@dxos/schema": "workspace:*",
     "@dxos/util": "workspace:*",
     "@effect/schema": "^0.75.1",
     "@radix-ui/react-context": "^1.0.0",
