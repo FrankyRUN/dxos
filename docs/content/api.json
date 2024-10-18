@@ -35589,9 +35589,9 @@
 										"type": "reference",
 										"target": {
 											"sourceFileName": "../packages/core/echo/echo-schema/src/types.ts",
-											"qualifiedName": "Identifiable"
+											"qualifiedName": "HasId"
 										},
-										"name": "Identifiable",
+										"name": "HasId",
 										"package": "@dxos/echo-schema"
 									}
 								]
@@ -234073,9 +234073,9 @@
 										"type": "reference",
 										"target": {
 											"sourceFileName": "../packages/core/echo/echo-schema/src/types.ts",
-											"qualifiedName": "Identifiable"
+											"qualifiedName": "HasId"
 										},
-										"name": "Identifiable",
+										"name": "HasId",
 										"package": "@dxos/echo-schema"
 									}
 								]
