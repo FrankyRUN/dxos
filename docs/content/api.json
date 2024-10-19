@@ -37269,7 +37269,7 @@
 						},
 						{
 							"id": 1997,
-							"name": "createEchoObject",
+							"name": "createObject",
 							"variant": "declaration",
 							"kind": 64,
 							"flags": {},
@@ -37283,7 +37283,7 @@
 							"signatures": [
 								{
 									"id": 1998,
-									"name": "createEchoObject",
+									"name": "createObject",
 									"variant": "signature",
 									"kind": 4096,
 									"flags": {},
@@ -235825,7 +235825,7 @@
 						},
 						{
 							"id": 12368,
-							"name": "createEchoObject",
+							"name": "createObject",
 							"variant": "declaration",
 							"kind": 64,
 							"flags": {},
@@ -235839,7 +235839,7 @@
 							"signatures": [
 								{
 									"id": 12369,
-									"name": "createEchoObject",
+									"name": "createObject",
 									"variant": "signature",
 									"kind": 4096,
 									"flags": {},
@@ -322864,11 +322864,11 @@
 		},
 		"1997": {
 			"sourceFileName": "../packages/core/echo/echo-db/src/echo-handler/create.ts",
-			"qualifiedName": "createEchoObject"
+			"qualifiedName": "createObject"
 		},
 		"1998": {
 			"sourceFileName": "../packages/core/echo/echo-db/src/echo-handler/create.ts",
-			"qualifiedName": "createEchoObject"
+			"qualifiedName": "createObject"
 		},
 		"1999": {
 			"sourceFileName": "../packages/core/echo/echo-db/src/echo-handler/create.ts",
@@ -364312,11 +364312,11 @@
 		},
 		"12368": {
 			"sourceFileName": "../packages/core/echo/echo-db/src/echo-handler/create.ts",
-			"qualifiedName": "createEchoObject"
+			"qualifiedName": "createObject"
 		},
 		"12369": {
 			"sourceFileName": "../packages/core/echo/echo-db/src/echo-handler/create.ts",
-			"qualifiedName": "createEchoObject"
+			"qualifiedName": "createObject"
 		},
 		"12370": {
 			"sourceFileName": "../packages/core/echo/echo-db/src/echo-handler/create.ts",
