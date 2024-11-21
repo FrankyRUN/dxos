@@ -35589,9 +35589,9 @@
 										"type": "reference",
 										"target": {
 											"sourceFileName": "../packages/core/echo/echo-schema/src/types.ts",
-											"qualifiedName": "Identifiable"
+											"qualifiedName": "HasId"
 										},
-										"name": "Identifiable",
+										"name": "HasId",
 										"package": "@dxos/echo-schema"
 									}
 								]
@@ -37269,7 +37269,7 @@
 						},
 						{
 							"id": 1997,
-							"name": "createEchoObject",
+							"name": "createObject",
 							"variant": "declaration",
 							"kind": 64,
 							"flags": {},
@@ -37283,7 +37283,7 @@
 							"signatures": [
 								{
 									"id": 1998,
-									"name": "createEchoObject",
+									"name": "createObject",
 									"variant": "signature",
 									"kind": 4096,
 									"flags": {},
@@ -234073,9 +234073,9 @@
 										"type": "reference",
 										"target": {
 											"sourceFileName": "../packages/core/echo/echo-schema/src/types.ts",
-											"qualifiedName": "Identifiable"
+											"qualifiedName": "HasId"
 										},
-										"name": "Identifiable",
+										"name": "HasId",
 										"package": "@dxos/echo-schema"
 									}
 								]
@@ -235825,7 +235825,7 @@
 						},
 						{
 							"id": 12368,
-							"name": "createEchoObject",
+							"name": "createObject",
 							"variant": "declaration",
 							"kind": 64,
 							"flags": {},
@@ -235839,7 +235839,7 @@
 							"signatures": [
 								{
 									"id": 12369,
-									"name": "createEchoObject",
+									"name": "createObject",
 									"variant": "signature",
 									"kind": 4096,
 									"flags": {},
@@ -295683,7 +295683,7 @@
 				},
 				{
 					"id": 14492,
-					"name": "BootstrapPluginsParams",
+					"name": "HostPluginParams",
 					"variant": "declaration",
 					"kind": 2097152,
 					"flags": {},
@@ -306922,7 +306922,7 @@
 									"type": {
 										"type": "reference",
 										"target": 14492,
-										"name": "BootstrapPluginsParams",
+										"name": "HostPluginParams",
 										"package": "@dxos/app-framework"
 									}
 								}
@@ -307631,7 +307631,7 @@
 									"type": {
 										"type": "reference",
 										"target": 14492,
-										"name": "BootstrapPluginsParams",
+										"name": "HostPluginParams",
 										"package": "@dxos/app-framework"
 									}
 								}
@@ -322864,11 +322864,11 @@
 		},
 		"1997": {
 			"sourceFileName": "../packages/core/echo/echo-db/src/echo-handler/create.ts",
-			"qualifiedName": "createEchoObject"
+			"qualifiedName": "createObject"
 		},
 		"1998": {
 			"sourceFileName": "../packages/core/echo/echo-db/src/echo-handler/create.ts",
-			"qualifiedName": "createEchoObject"
+			"qualifiedName": "createObject"
 		},
 		"1999": {
 			"sourceFileName": "../packages/core/echo/echo-db/src/echo-handler/create.ts",
@@ -364312,11 +364312,11 @@
 		},
 		"12368": {
 			"sourceFileName": "../packages/core/echo/echo-db/src/echo-handler/create.ts",
-			"qualifiedName": "createEchoObject"
+			"qualifiedName": "createObject"
 		},
 		"12369": {
 			"sourceFileName": "../packages/core/echo/echo-db/src/echo-handler/create.ts",
-			"qualifiedName": "createEchoObject"
+			"qualifiedName": "createObject"
 		},
 		"12370": {
 			"sourceFileName": "../packages/core/echo/echo-db/src/echo-handler/create.ts",
@@ -372796,7 +372796,7 @@
 		},
 		"14492": {
 			"sourceFileName": "../packages/sdk/app-framework/src/plugins/PluginHost/PluginHost.tsx",
-			"qualifiedName": "BootstrapPluginsParams"
+			"qualifiedName": "HostPluginParams"
 		},
 		"14493": {
 			"sourceFileName": "../packages/sdk/app-framework/src/plugins/PluginHost/PluginHost.tsx",
