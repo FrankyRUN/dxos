@@ -32048,7 +32048,7 @@
 														"name": "any"
 													}
 												],
-												"name": "EchoReactiveObject",
+												"name": "ReactiveEchoObject",
 												"package": "@dxos/echo-schema"
 											}
 										}
@@ -32253,7 +32253,7 @@
 														"refersToTypeParameter": true
 													}
 												],
-												"name": "EchoReactiveObject",
+												"name": "ReactiveEchoObject",
 												"package": "@dxos/echo-schema"
 											}
 										}
@@ -32423,7 +32423,7 @@
 																			"refersToTypeParameter": true
 																		}
 																	],
-																	"name": "EchoReactiveObject",
+																	"name": "ReactiveEchoObject",
 																	"package": "@dxos/echo-schema"
 																}
 															]
@@ -32609,7 +32609,7 @@
 																"refersToTypeParameter": true
 															}
 														],
-														"name": "EchoReactiveObject",
+														"name": "ReactiveEchoObject",
 														"package": "@dxos/echo-schema"
 													}
 												]
@@ -32776,7 +32776,7 @@
 																		"refersToTypeParameter": true
 																	}
 																],
-																"name": "EchoReactiveObject",
+																"name": "ReactiveEchoObject",
 																"package": "@dxos/echo-schema"
 															}
 														]
@@ -32839,7 +32839,7 @@
 																"name": "any"
 															}
 														],
-														"name": "EchoReactiveObject",
+														"name": "ReactiveEchoObject",
 														"package": "@dxos/echo-schema"
 													}
 												}
@@ -34684,7 +34684,7 @@
 													"name": "any"
 												}
 											],
-											"name": "EchoReactiveObject",
+											"name": "ReactiveEchoObject",
 											"package": "@dxos/echo-schema"
 										}
 									}
@@ -35547,7 +35547,7 @@
 						},
 						{
 							"id": 1919,
-							"name": "EchoReactiveObject",
+							"name": "ReactiveEchoObject",
 							"variant": "declaration",
 							"kind": 2097152,
 							"flags": {},
@@ -37228,7 +37228,7 @@
 														"refersToTypeParameter": true
 													}
 												],
-												"name": "EchoReactiveObject",
+												"name": "ReactiveEchoObject",
 												"package": "@dxos/echo-schema"
 											}
 										},
@@ -37341,7 +37341,7 @@
 												"refersToTypeParameter": true
 											}
 										],
-										"name": "EchoReactiveObject",
+										"name": "ReactiveEchoObject",
 										"package": "@dxos/echo-schema"
 									}
 								}
@@ -37839,7 +37839,7 @@
 														"refersToTypeParameter": true
 													}
 												],
-												"name": "EchoReactiveObject",
+												"name": "ReactiveEchoObject",
 												"package": "@dxos/echo-schema"
 											}
 										}
@@ -38472,7 +38472,7 @@
 														"refersToTypeParameter": true
 													}
 												],
-												"name": "EchoReactiveObject",
+												"name": "ReactiveEchoObject",
 												"package": "@dxos/echo-schema"
 											}
 										}
@@ -38578,7 +38578,7 @@
 																				"name": "any"
 																			}
 																		],
-																		"name": "EchoReactiveObject",
+																		"name": "ReactiveEchoObject",
 																		"package": "@dxos/echo-schema"
 																	}
 																]
@@ -38709,7 +38709,7 @@
 													"name": "any"
 												}
 											],
-											"name": "EchoReactiveObject",
+											"name": "ReactiveEchoObject",
 											"package": "@dxos/echo-schema"
 										}
 									}
@@ -38823,7 +38823,7 @@
 														"name": "any"
 													}
 												],
-												"name": "EchoReactiveObject",
+												"name": "ReactiveEchoObject",
 												"package": "@dxos/echo-schema"
 											}
 										},
@@ -230532,7 +230532,7 @@
 														"name": "any"
 													}
 												],
-												"name": "EchoReactiveObject",
+												"name": "ReactiveEchoObject",
 												"package": "@dxos/echo-schema"
 											}
 										}
@@ -230737,7 +230737,7 @@
 														"refersToTypeParameter": true
 													}
 												],
-												"name": "EchoReactiveObject",
+												"name": "ReactiveEchoObject",
 												"package": "@dxos/echo-schema"
 											}
 										}
@@ -230907,7 +230907,7 @@
 																			"refersToTypeParameter": true
 																		}
 																	],
-																	"name": "EchoReactiveObject",
+																	"name": "ReactiveEchoObject",
 																	"package": "@dxos/echo-schema"
 																}
 															]
@@ -231093,7 +231093,7 @@
 																"refersToTypeParameter": true
 															}
 														],
-														"name": "EchoReactiveObject",
+														"name": "ReactiveEchoObject",
 														"package": "@dxos/echo-schema"
 													}
 												]
@@ -231260,7 +231260,7 @@
 																		"refersToTypeParameter": true
 																	}
 																],
-																"name": "EchoReactiveObject",
+																"name": "ReactiveEchoObject",
 																"package": "@dxos/echo-schema"
 															}
 														]
@@ -231323,7 +231323,7 @@
 																"name": "any"
 															}
 														],
-														"name": "EchoReactiveObject",
+														"name": "ReactiveEchoObject",
 														"package": "@dxos/echo-schema"
 													}
 												}
@@ -233168,7 +233168,7 @@
 													"name": "any"
 												}
 											],
-											"name": "EchoReactiveObject",
+											"name": "ReactiveEchoObject",
 											"package": "@dxos/echo-schema"
 										}
 									}
@@ -234031,7 +234031,7 @@
 						},
 						{
 							"id": 12287,
-							"name": "EchoReactiveObject",
+							"name": "ReactiveEchoObject",
 							"variant": "declaration",
 							"kind": 2097152,
 							"flags": {},
@@ -235784,7 +235784,7 @@
 														"refersToTypeParameter": true
 													}
 												],
-												"name": "EchoReactiveObject",
+												"name": "ReactiveEchoObject",
 												"package": "@dxos/echo-schema"
 											}
 										},
@@ -235897,7 +235897,7 @@
 												"refersToTypeParameter": true
 											}
 										],
-										"name": "EchoReactiveObject",
+										"name": "ReactiveEchoObject",
 										"package": "@dxos/echo-schema"
 									}
 								}
@@ -236393,7 +236393,7 @@
 														"refersToTypeParameter": true
 													}
 												],
-												"name": "EchoReactiveObject",
+												"name": "ReactiveEchoObject",
 												"package": "@dxos/echo-schema"
 											}
 										}
@@ -237024,7 +237024,7 @@
 														"refersToTypeParameter": true
 													}
 												],
-												"name": "EchoReactiveObject",
+												"name": "ReactiveEchoObject",
 												"package": "@dxos/echo-schema"
 											}
 										}
@@ -237130,7 +237130,7 @@
 																				"name": "any"
 																			}
 																		],
-																		"name": "EchoReactiveObject",
+																		"name": "ReactiveEchoObject",
 																		"package": "@dxos/echo-schema"
 																	}
 																]
@@ -237261,7 +237261,7 @@
 													"name": "any"
 												}
 											],
-											"name": "EchoReactiveObject",
+											"name": "ReactiveEchoObject",
 											"package": "@dxos/echo-schema"
 										}
 									}
@@ -237373,7 +237373,7 @@
 														"name": "any"
 													}
 												],
-												"name": "EchoReactiveObject",
+												"name": "ReactiveEchoObject",
 												"package": "@dxos/echo-schema"
 											}
 										},
@@ -237954,7 +237954,7 @@
 														"name": "any"
 													}
 												],
-												"name": "EchoReactiveObject",
+												"name": "ReactiveEchoObject",
 												"package": "@dxos/echo-schema"
 											}
 										}
@@ -322552,7 +322552,7 @@
 		},
 		"1919": {
 			"sourceFileName": "../packages/core/echo/echo-schema/src/types.ts",
-			"qualifiedName": "EchoReactiveObject"
+			"qualifiedName": "ReactiveEchoObject"
 		},
 		"1920": {
 			"sourceFileName": "../packages/core/echo/echo-schema/src/types.ts",
@@ -363988,7 +363988,7 @@
 		},
 		"12287": {
 			"sourceFileName": "../packages/core/echo/echo-schema/src/types.ts",
-			"qualifiedName": "EchoReactiveObject"
+			"qualifiedName": "ReactiveEchoObject"
 		},
 		"12288": {
 			"sourceFileName": "../packages/core/echo/echo-schema/src/types.ts",
