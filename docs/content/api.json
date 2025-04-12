@@ -34129,9 +34129,9 @@
 														"type": "reference",
 														"target": {
 															"sourceFileName": "../packages/common/async/src/events.ts",
-															"qualifiedName": "UnsubscribeCallback"
+															"qualifiedName": "CleanupFn"
 														},
-														"name": "UnsubscribeCallback",
+														"name": "CleanupFn",
 														"package": "@dxos/async"
 													}
 												}
@@ -62990,9 +62990,9 @@
 												"type": "reference",
 												"target": {
 													"sourceFileName": "../packages/common/async/src/events.ts",
-													"qualifiedName": "UnsubscribeCallback"
+													"qualifiedName": "CleanupFn"
 												},
-												"name": "UnsubscribeCallback",
+												"name": "CleanupFn",
 												"package": "@dxos/async"
 											}
 										}
@@ -63087,9 +63087,9 @@
 												"type": "reference",
 												"target": {
 													"sourceFileName": "../packages/common/async/src/events.ts",
-													"qualifiedName": "UnsubscribeCallback"
+													"qualifiedName": "CleanupFn"
 												},
-												"name": "UnsubscribeCallback",
+												"name": "CleanupFn",
 												"package": "@dxos/async"
 											}
 										}
@@ -232613,9 +232613,9 @@
 														"type": "reference",
 														"target": {
 															"sourceFileName": "../packages/common/async/src/events.ts",
-															"qualifiedName": "UnsubscribeCallback"
+															"qualifiedName": "CleanupFn"
 														},
-														"name": "UnsubscribeCallback",
+														"name": "CleanupFn",
 														"package": "@dxos/async"
 													}
 												}
@@ -261320,9 +261320,9 @@
 												"type": "reference",
 												"target": {
 													"sourceFileName": "../packages/common/async/src/events.ts",
-													"qualifiedName": "UnsubscribeCallback"
+													"qualifiedName": "CleanupFn"
 												},
-												"name": "UnsubscribeCallback",
+												"name": "CleanupFn",
 												"package": "@dxos/async"
 											}
 										}
@@ -261413,9 +261413,9 @@
 												"type": "reference",
 												"target": {
 													"sourceFileName": "../packages/common/async/src/events.ts",
-													"qualifiedName": "UnsubscribeCallback"
+													"qualifiedName": "CleanupFn"
 												},
-												"name": "UnsubscribeCallback",
+												"name": "CleanupFn",
 												"package": "@dxos/async"
 											}
 										}
@@ -297042,9 +297042,9 @@
 														"type": "reference",
 														"target": {
 															"sourceFileName": "../packages/common/async/src/events.ts",
-															"qualifiedName": "UnsubscribeCallback"
+															"qualifiedName": "CleanupFn"
 														},
-														"name": "UnsubscribeCallback",
+														"name": "CleanupFn",
 														"package": "@dxos/async"
 													}
 												}
