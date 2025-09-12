@@ -20,7 +20,6 @@ import { useStreamingText } from '../../hooks';
 
 import { MarkdownContent } from './MarkdownContent';
 import { MarkdownStream, type MarkdownStreamProps } from './MarkdownStream';
-import { registry } from './registry';
 import { type TextStreamOptions, textStream, useTextStream } from './testing';
 import doc from './testing/doc.md?raw';
 
@@ -60,14 +59,7 @@ const DefaultStory = ({ content = '', options, streamOptions = testOptions }: St
         </Toolbar.Button>
         <Toolbar.Button onClick={handleReset}>Reset</Toolbar.Button>
       </Toolbar.Root>
-      <MarkdownStream
-        content={str}
-        options={options}
-        userHue={userHue}
-        // classNames='[&_.cm-scroller]:pli-cardSpacingInline [&_.cm-scroller]:plb-cardSpacingBlock min-bs-0'
-        registry={registry}
-        onEvent={(ev) => console.log(ev)}
-      />
+      <MarkdownStream content={str} options={options} userHue={userHue} onEvent={(ev) => console.log(ev)} />
     </div>
   );
 };
@@ -104,12 +96,6 @@ export const Streaming: Story = {
 
 export const Components = () => {
   return (
-    <MarkdownContent
-      content={doc}
-      userHue={userHue}
-      options={{ autoScroll: true }}
-      registry={registry}
-      onEvent={(ev) => console.log(ev)}
-    />
+    <MarkdownContent content={doc} userHue={userHue} options={{ autoScroll: true }} onEvent={(ev) => console.log(ev)} />
   );
 };
