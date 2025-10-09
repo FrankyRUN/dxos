@@ -32,7 +32,7 @@
     "yargs": "~16.2.0"
   },
   "devDependencies": {
-    "@babel/core": "^7.18.13",
+    "@babel/core": "^7.28.4",
     "@types/color-hash": "^1.0.1",
     "@types/lodash.defaultsdeep": "^4.6.6",
     "@types/lodash.pick": "^4.4.7",

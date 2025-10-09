@@ -25,7 +25,7 @@
     "react-json-tree": "^0.18.0"
   },
   "devDependencies": {
-    "@babel/core": "^7.18.13",
+    "@babel/core": "^7.28.4",
     "@dxos/test-utils": "workspace:*",
     "@types/react": "~19.2.2",
     "@types/react-dom": "~19.2.1",
