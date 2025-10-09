@@ -81,7 +81,7 @@
     "@opentelemetry/sdk-trace-web": "^2.1.0",
     "@opentelemetry/semantic-conventions": "^1.37.0",
     "@segment/analytics-node": "^2.1.0",
-    "@segment/snippet": "^4.15.3",
+    "@segment/snippet": "^5.2.1",
     "@sentry/browser": "^8.8.0",
     "@sentry/node": "^8.8.0",
     "debug": "^4.3.4",
